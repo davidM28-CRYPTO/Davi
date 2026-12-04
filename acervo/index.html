@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Acervo Viral Dark · 10 packs de vídeos virais por R$27</title>
-<meta name="description" content="10 packs de vídeos virais prontos pro seu TikTok, Reels e canal dark. Poste sem aparecer. R$27, pagamento único, 7 dias pra pedir reembolso.">
+<meta name="description" content="Mais de 50.000 vídeos virais em 10 packs prontos pro seu TikTok, Reels e canal dark. Poste sem aparecer. R$27, pagamento único, 7 dias pra pedir reembolso.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -47,11 +47,11 @@
   .pain .big{font-family:'Bebas Neue',sans-serif;font-size:clamp(30px,5vw,40px);color:var(--text);line-height:1.1;margin-top:22px}
 
   /* PACKS */
-  .packs{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-  .pack{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;display:flex;gap:14px;align-items:center}
-  .pack b{font-family:'Bebas Neue',sans-serif;font-size:30px;color:var(--orange);font-weight:400;line-height:1;min-width:36px}
-  .pack span{font-size:15px;color:var(--muted)}
-  .todo{color:#ffb347!important;font-style:italic}
+  .stat{text-align:center;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:34px 20px;box-shadow:inset 0 0 60px rgba(255,106,0,.08)}
+  .stat .num{font-family:'Bebas Neue',sans-serif;font-size:clamp(84px,18vw,132px);line-height:.9;color:var(--orange)}
+  .stat .lbl{font-family:'Bebas Neue',sans-serif;font-size:clamp(28px,5vw,38px);line-height:1;margin-top:4px}
+  .stat .split{color:var(--muted);margin-top:12px;font-size:18px}
+  .stat .split strong{color:var(--text)}
   .packs-note{text-align:center;color:var(--muted);margin-top:22px}
   .packs-note strong{color:var(--text)}
 
@@ -83,14 +83,14 @@
   .guarantee p{font-size:15px;color:var(--muted)}
   .guarantee strong{color:var(--text)}
 
-  footer{padding:30px 0 110px;text-align:center;font-size:13px;color:var(--dim);border-top:1px solid var(--line)}
+  footer{padding:0 0 90px}
 
   /* CTA FIXO NO CELULAR */
   .sticky{position:fixed;left:0;right:0;bottom:0;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(11,9,8,.94);backdrop-filter:blur(8px);border-top:1px solid var(--line);transform:translateY(110%);transition:transform .25s ease;z-index:50}
   .sticky.on{transform:translateY(0)}
   .sticky .cta{padding:16px;font-size:16px;max-width:520px}
-  @media (min-width:900px){.sticky{display:none} footer{padding-bottom:30px}}
-  @media (max-width:520px){.packs{grid-template-columns:1fr} section{padding:52px 0}}
+  @media (min-width:900px){.sticky{display:none} footer{padding-bottom:0}}
+  @media (max-width:520px){section{padding:52px 0}}
   @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.cta,.sticky{transition:none}}
 </style>
 </head>
@@ -102,7 +102,7 @@
   <div class="wrap">
     <span class="tag">TikTok · Reels · Canal dark</span>
     <h1>Pare de travar na hora de decidir <span class="hl">o que postar</span></h1>
-    <p class="sub"><strong>10 packs de vídeos virais prontos</strong> pro seu TikTok, Reels e canal dark. Você escolhe o tema, baixa e posta. Sem aparecer.</p>
+    <p class="sub"><strong>Mais de 50.000 vídeos virais prontos</strong>, separados em 10 packs pro seu TikTok, Reels e canal dark. Você escolhe o tema, baixa e posta. Sem aparecer.</p>
     <img class="mock" src="mockup.jpg" alt="Acervo com 10 packs de vídeos virais para TikTok, Reels e YouTube Shorts" width="758" height="817">
     <a class="cta" href="#checkout">Quero os 10 packs por R$27
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
@@ -114,27 +114,19 @@
   <div class="wrap">
     <p>Você quer postar <strong>sem mostrar o rosto</strong>.</p>
     <p>Abre o app, olha pra tela e a pergunta é sempre a mesma: <strong>o que eu posto hoje?</strong></p>
-    <p class="big">O acervo responde essa pergunta por você:<br><span class="hl">10 temas, vídeos prontos, é só escolher.</span></p>
+    <p class="big">O acervo responde essa pergunta por você:<br><span class="hl">+50.000 vídeos prontos, é só escolher.</span></p>
   </div>
 </section>
 
 <section>
   <div class="wrap">
     <h2>O que tem <span class="hl">dentro do acervo</span></h2>
-    <div class="packs">
-      <!-- PREENCHA: tema e quantidade de vídeos de cada pack -->
-      <div class="pack"><b>01</b><span class="todo">[tema · nº de vídeos]</span></div>
-      <div class="pack"><b>02</b><span class="todo">[tema · nº de vídeos]</span></div>
-      <div class="pack"><b>03</b><span class="todo">[tema · nº de vídeos]</span></div>
-      <div class="pack"><b>04</b><span class="todo">[tema · nº de vídeos]</span></div>
-      <div class="pack"><b>05</b><span class="todo">[tema · nº de vídeos]</span></div>
-      <div class="pack"><b>06</b><span class="todo">[tema · nº de vídeos]</span></div>
-      <div class="pack"><b>07</b><span class="todo">[tema · nº de vídeos]</span></div>
-      <div class="pack"><b>08</b><span class="todo">[tema · nº de vídeos]</span></div>
-      <div class="pack"><b>09</b><span class="todo">[tema · nº de vídeos]</span></div>
-      <div class="pack"><b>10</b><span class="todo">[tema · nº de vídeos]</span></div>
+    <div class="stat">
+      <div class="num">+50.000</div>
+      <div class="lbl">vídeos virais</div>
+      <div class="split">divididos em <strong>10 packs por tema</strong></div>
     </div>
-    <p class="packs-note">Pegue o pack que combina com o seu perfil. <strong>Os 10 vêm juntos, por R$27.</strong></p>
+    <p class="packs-note">É conteúdo pra postar todo dia por muito tempo. Pegue o pack que combina com o seu perfil. <strong>Os 10 vêm juntos, por R$27.</strong></p>
   </div>
 </section>
 
@@ -181,7 +173,7 @@
 
 <section class="final">
   <div class="wrap">
-    <h2>10 packs de vídeos virais.<br><span class="hl">Um pagamento.</span></h2>
+    <h2>+50.000 vídeos em 10 packs.<br><span class="hl">Um pagamento.</span></h2>
     <div class="price">
       <div class="val"><small>R$</small>27</div>
       <div class="once">pagamento único</div>
@@ -195,11 +187,7 @@
   </div>
 </section>
 
-<footer>
-  <div class="wrap">
-    © 2026 <span class="todo">[sua marca]</span> · <span class="todo">[CNPJ ou CPF]</span> · Contato: <span class="todo">[WhatsApp ou e-mail]</span>
-  </div>
-</footer>
+<footer></footer>
 
 <div class="sticky" id="sticky">
   <a class="cta" href="#checkout">Quero os 10 packs por R$27</a>
